@@ -1,4 +1,10 @@
 {
+  "APPLICATION_SELECTOR": {
+    "PRODUCT_NAME": "Product name",
+    "APP_ID": "App ID",
+    "REQUIRED_OR_TOO_LONG": "This field is required and must be at most 255 characters.",
+    "LOAD_FAILED": "Applications could not be loaded. You can enter the product and app ID manually."
+  },
   "ACTIONS": {
     "CONFIRMATION": {
       "NO": "No",

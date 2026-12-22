@@ -9,7 +9,8 @@ const config = withModuleFederationPlugin({
   exposes: {
     './OneCXPermissionModule': 'src/main.ts',
     './OneCXUserRolesPermissionsComponent':
-      'src/app/remotes/user-roles-permissions/user-roles-permissions.component.main.ts'
+      'src/app/remotes/user-roles-permissions/user-roles-permissions.component.main.ts',
+    './OneCXApplicationSelectorComponent': 'src/app/remotes/application-selector/application-selector.component.main.ts'
   },
   shared: share({
     '@angular/core': { requiredVersion: 'auto', includeSecondaries: true },
