@@ -31,6 +31,13 @@ app:
           technology: WEBCOMPONENTMODULE
           remoteName: onecx-permission
           tagName: ocx-user-roles-permissions-component
+        application-selector:
+          exposedModule: "./OneCXApplicationSelectorComponent"
+          description: "Select a product and application"
+          type: COMPONENT
+          technology: WEBCOMPONENTMODULE
+          remoteName: onecx-permission
+          tagName: ocx-permission-application-selector
     # Microservice
     microservice:
       spec:
